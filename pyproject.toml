@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fusiontrees"
+version = "1.0.0"
+description = "Graph-informed neural representation fusion and leakage-free ensemble learning for cancer detection from cfDNA fragment-end signatures"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "lightgbm", "torch", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

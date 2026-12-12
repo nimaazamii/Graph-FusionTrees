@@ -1,0 +1,7 @@
+{
+  "scope": "target_BS_HCC_control",
+  "top_k": 64,
+  "nn": {"lr": 0.001, "wd": 0.01, "p": 0.3, "d": 128, "aux": 0.6, "bs": 4096, "hidden": 256},
+  "trees": {"leaves": 31, "lr": 0.02, "mcs": 200, "col": 0.5, "lam": 10.0, "et_leaf": 1, "et_feat": 0.5},
+  "threshold": 0.5
+}

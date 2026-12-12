@@ -1,0 +1,8 @@
+{
+  "scope": "ALL",
+  "top_k": 64,
+  "nn": {"lr": 0.001, "wd": 0.01, "p": 0.2, "d": 64, "aux": 0.6, "bs": 4096, "hidden": 256},
+  "trees": {"leaves": 63, "lr": 0.03, "mcs": 100, "col": 0.3, "lam": 1.0, "et_leaf": 10, "et_feat": 0.5},
+  "threshold": 0.5,
+  "folds": 4, "epochs": 30, "patience": 5, "seeds": 3, "et_trees": 400, "round_factor": 1.15, "seed": 42
+}
